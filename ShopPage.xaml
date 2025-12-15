@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SebastianIoanaLab7.ShopPage"
+             Title="ShopPage">
+
+    <ContentPage.Content>
+        <StackLayout Margin="20">
+
+            <!-- Shop name -->
+            <Editor Placeholder="Enter shop name"
+                    Margin="20"
+                    Text="{Binding ShopName}"
+                    HeightRequest="50" />
+
+            <!-- Shop address -->
+            <Editor Placeholder="Enter shop address"
+                    Margin="20"
+                    Text="{Binding Adress}"
+                    HeightRequest="50" />
+
+            <!-- Buttons -->
+            <Grid Margin="20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Save -->
+                <Button Text="Save Shop"
+                        Grid.Column="0"
+                        MaximumWidthRequest="200"
+                        Clicked="OnSaveButtonClicked" />
+
+                <!-- Delete -->
+                <Button Text="Delete Shop"
+                        Grid.Column="1"
+                        MaximumWidthRequest="200"
+                        Clicked="OnDeleteButtonClicked" />
+
+                <!-- Map -->
+                <Button Text="Show on Map"
+                        Grid.Column="2"
+                        MaximumWidthRequest="200"
+                        Clicked="OnShowMapButtonClicked" />
+
+            </Grid>
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
